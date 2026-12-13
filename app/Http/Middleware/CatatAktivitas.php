@@ -11,8 +11,9 @@ class CatatAktivitas
 {
     public function handle(Request $request, Closure $next): Response
     {
-        $email = $request->user()?->email ?? 'guest';
-        Log::info("Aktivitas Admin: {$email} mengakses {$request->path()}");
+        if ($request->user()) {
+            Log::info('Aktivitas Admin - User: ' . $request->user()->email . ' | Path: ' . $request->path());
+        }
 
         return $next($request);
     }

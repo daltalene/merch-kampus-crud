@@ -29,13 +29,13 @@ class ProductRequest extends FormRequest
     public function messages(): array
     {
         return [
-            'name.required' => 'Nama produk wajib diisi.',
-            'name.unique' => 'Nama produk sudah terdaftar, gunakan nama lain.',
+            'name.required'     => 'Nama produk wajib diisi.',
+            'name.unique'       => 'Nama produk sudah digunakan, silakan pilih nama lain.',
             'category.required' => 'Kategori produk wajib dipilih.',
-            'price.required' => 'Harga produk wajib diisi.',
-            'price.min' => 'Harga produk tidak boleh kurang dari 0.',
-            'stock.required' => 'Stok produk wajib diisi.',
-            'stock.min' => 'Stok produk tidak boleh kurang dari 0.',
+            'price.required'    => 'Harga produk wajib diisi.',
+            'price.min'         => 'Harga produk tidak boleh kurang dari 0.',
+            'stock.required'    => 'Stok produk wajib diisi.',
+            'stock.min'         => 'Stok produk tidak boleh kurang dari 0.',
         ];
     }
 }
